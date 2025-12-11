@@ -45,7 +45,7 @@ export default function App() {
 
   return (
     <View style={styles.container}>
-      <Text>version - 2</Text>
+      <Text>this is brach version - 1</Text>
 
     <TextInput placeholder="Name..." onChange={(e) => {setNewName(e.target.value)}} />
     <TextInput type="number" placeholder="Age..." onChange={(e) => {setNewAge(e.target.value)}} />
